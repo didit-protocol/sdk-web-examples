@@ -3,7 +3,7 @@
 Angular demo for the Didit Web SDK identity verification.
 
 Check for details about how the sdk works
-https://github.com/didit-protocol/sdk-web
+https://docs.didit.me/reference/web-sdks
 
 
 ## Setup
