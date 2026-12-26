@@ -69,7 +69,7 @@ function App() {
   const [result, setResult] = useState<VerificationResult | null>(null);
 
   const [workflowId, setWorkflowId] = useState("7d260a07-58f7-4e10-a24c-580ec401e0cb");
-  const [apiKey, setApiKey] = useState("W_gHSbmpd_A6T_XFN4BT8p4jHEsIJ7dL82PXYKBGupA");
+  const [apiKey, setApiKey] = useState("YOUR_API_KEY");
 
   const [advancedOpen, setAdvancedOpen] = useState(false);
   const [vendorData, setVendorData] = useState("");

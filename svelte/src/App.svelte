@@ -21,7 +21,7 @@
   let result: VerificationResult | null = $state(null);
 
   let workflowId = $state("7d260a07-58f7-4e10-a24c-580ec401e0cb");
-  let apiKey = $state("W_gHSbmpd_A6T_XFN4BT8p4jHEsIJ7dL82PXYKBGupA");
+  let apiKey = $state("YOUR_API_KEY");
 
   let advancedOpen = $state(false);
   let vendorData = $state("");

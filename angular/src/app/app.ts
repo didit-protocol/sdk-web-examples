@@ -45,7 +45,7 @@ export class App implements OnInit, AfterViewInit {
   result: VerificationResult | null = null;
 
   workflowId = '7d260a07-58f7-4e10-a24c-580ec401e0cb';
-  apiKey = 'W_gHSbmpd_A6T_XFN4BT8p4jHEsIJ7dL82PXYKBGupA';
+  apiKey = 'YOUR_API_KEY';
   workflowLoading = false;
 
   // Button disabled flags (like vanilla's btn.disabled)
